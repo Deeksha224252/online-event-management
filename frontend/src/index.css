@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌙 BODY BACKGROUND */
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ✨ SMOOTH TRANSITIONS */
+button {
+  transition: all 0.3s ease;
+}
+
+/* 💖 BUTTON HOVER EFFECT */
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* 🌸 FLOAT ANIMATION */
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(10deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+/* 🌸 GLOW EFFECT */
+.glow {
+  box-shadow: 0 0 15px pink, 0 0 30px rgba(255, 105, 180, 0.5);
+}
+
+/* 🌸 GLASS CARD STYLE */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+}
+
+/* 🌸 SCROLLBAR STYLE */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff69b4;
+  border-radius: 10px;
+}

@@ -1,0 +1,71 @@
+/* 🌸 GLOBAL */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ffe4ec, #e0f7fa);
+}
+
+/* 🌸 MAIN CONTAINER */
+.container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 25px;
+  background: white;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* 🌸 TITLE */
+h1 {
+  color: #ff69b4;
+  font-weight: 600;
+}
+
+/* 🌸 INPUTS */
+input, select {
+  width: 90%;
+  padding: 12px;
+  margin: 10px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+/* 🌸 BUTTON */
+button {
+  background: #ff69b4;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  margin: 10px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff1493;
+  transform: scale(1.05);
+}
+
+/* 🌸 CARD */
+.card {
+  background: #fff0f5;
+  padding: 12px;
+  border-radius: 15px;
+  margin: 12px 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* 🌸 IMAGES */
+img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+/* 🌸 TEXT */
+p {
+  margin: 5px;
+}
